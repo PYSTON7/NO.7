@@ -1,23 +1,45 @@
  .number {
-            font-size: 50px;
-            color: rgb(0, 0, 0);
-            font-weight: bold;
-            text-align: center;
-            border: 2px solid rgb(13, 255, 0);
-            padding: 20px;
-            width: 100px;
-            margin: 50px auto;
-            border-radius: 10px;
-            background-color: rgb(67, 75, 166); }
-
-            .list {
-                text-align: center;
-                margin-top: 20px;
-                text-decoration-color: black;
-                background-color: rgb(148, 188, 15);
-                border: 2px solid black;
-                border-radius: 10px;
-                width: 200px;
-                margin: 20px auto;
-
-            }
+    font-size: 50px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid rgb(13, 255, 0);
+    padding: 20px;
+    width: 100px;
+    margin: 50px auto;
+    border-radius: 10px;
+    background-color: rgb(67, 75, 166);
+}
+          .list {
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgb(148, 188, 15);
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 200px;
+    margin: 20px auto;
+    padding: 10px;
+}
+                .list ul {
+                    list-style-type: none;
+                    padding: 0;
+                }
+                    .list ul li {
+                        display: inline-block;
+                        margin: 0 10px;
+                    }
+                        .list ul li a {
+                            text-decoration: none;
+                            color: black;
+                            font-weight: bold;
+                            font-size: 18px;
+                        }
+h1 {
+    color: red;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+    line-height: 1.5;
+}            
