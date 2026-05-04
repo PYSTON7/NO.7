@@ -1,0 +1,23 @@
+ .number {
+            font-size: 50px;
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+            text-align: center;
+            border: 2px solid rgb(13, 255, 0);
+            padding: 20px;
+            width: 100px;
+            margin: 50px auto;
+            border-radius: 10px;
+            background-color: rgb(67, 75, 166); }
+
+            .list {
+                text-align: center;
+                margin-top: 20px;
+                text-decoration-color: black;
+                background-color: rgb(148, 188, 15);
+                border: 2px solid black;
+                border-radius: 10px;
+                width: 200px;
+                margin: 20px auto;
+
+            }
